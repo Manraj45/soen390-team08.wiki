@@ -1,3 +1,3 @@
 Images
 
-[[iamges/AccountManagement.PNG]]
+[[images/AccountManagement.PNG]]
