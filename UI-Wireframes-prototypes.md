@@ -1,3 +1,3 @@
 Images
 
-![](https://imgur.com/uHe9HCH)
+[(https://imgur.com/uHe9HCH)]
