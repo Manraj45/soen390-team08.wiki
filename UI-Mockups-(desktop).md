@@ -1,6 +1,6 @@
 ## Login & Registration
-Login (desktop) | Registration (desktop)
-:--------------:|:----------------------:
+Login | Registration
+:----:|:------------:
 [[images/desktop_login.png]] | [[images/desktop_registration.png]]
 
 The user is presented with the Login page upon landing on our website. They have two options: either they log in, assuming their credentials match one of the ones in our database, or they can register, where they will be redirected to the Registration page.
@@ -45,3 +45,7 @@ Permission management | Inventory
 Permission management allows the manager of the company to add or restrict permissions to the employees also using the ERP, should they want to make component orders, manage invoices, change the configuration of automated emails, or more.
 
 The inventory page will allow the company to keep track of their factory productions, sorted by location. The inventory should display what has been produced, what is currently being produced, and what is queued to be produced.
+
+***
+
+## Mobile mockups can be found [here](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile)).
