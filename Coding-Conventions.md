@@ -3,7 +3,7 @@
 * Second Rule
 
 # Backend
-* Include semicolon after every statement, even if not required by Javascript/Typescript.
+* Include semicolon after every statement, even if Javascript/Typescript has automatic semicolon insertion.
 * Use camelCase for variables and functions.
 * Files representing models and services should be CamelCase.
 * Files representing routes should be lower case and multiple words should be separated by an underscore (_).
