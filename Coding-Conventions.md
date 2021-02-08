@@ -2,6 +2,10 @@
 * The `camelCase` coding convention is used for the following:
     * Variable names and function names within classes
 * Global variables are ALL CAPS and follow the snake_case coding convention.
+* Imports should be seperated into block, sorted alphabetically.
+    * The first block should pertain to dependency imports
+    * The second block should pertain to component imports
+    * The third block should pertain to style imports.
 
 # Backend
 * Include semicolons after every statement, even if Typescript utilises automatic semicolon insertion.
