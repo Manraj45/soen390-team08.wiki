@@ -10,3 +10,4 @@
     2. [Mobile Mockups](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile))
 4. Others
     1. [Coding Convention](https://github.com/nasaku898/soen390-team08/wiki/Coding-Conventions)
+    2. [Review Methodology](https://github.com/nasaku898/soen390-team08/wiki/Review-Methdology)
