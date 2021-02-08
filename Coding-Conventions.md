@@ -1,11 +1,14 @@
 # Frontend
-* First Rule
-* Second Rule
+* The `camelCase` coding convention is used for the following:
+    * Variable names and function names within classes
+* Global variables are ALL CAPS and follow the snake_case coding convention.
 
 # Backend
-* Include semicolon after every statement, even if Javascript/Typescript has automatic semicolon insertion.
-* Use camelCase for variables and functions.
-* Files representing models and services should be CamelCase.
-* Files representing routes should be lower case and multiple words should be separated by an underscore (_).
-* Folders that contain services files should be named with camelCase.
-* DAO files should be named using CamelCase.
+* Include semicolons after every statement, even if Typescript utilises automatic semicolon insertion.
+* The `camelCase` coding convention is used for the following:
+    * Folders containing files pertaining to the various services
+    * Files representing models and services
+    * Data Access Object (DAO) files
+    * Variable names and function names within classes 
+* The `snake_case` coding convention is used for the following:
+    * Files representing routes
