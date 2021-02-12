@@ -5,5 +5,3 @@
 3. Have Docker Compose installed (it comes packaged with Docker Desktop for Mac and Windows OS).
 4. Have the VSC Docker extension installed.
 
-## Running the project
-Run `docker-compose up --build` in your terminal to run the project. The project should be available at http://localhost:3000/
