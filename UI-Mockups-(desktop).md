@@ -1,3 +1,5 @@
+> The change logs can be found [here](https://github.com/nasaku898/soen390-team08/wiki)
+
 ## Login & Registration
 Login | Registration
 :----:|:------------:
