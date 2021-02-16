@@ -5,3 +5,5 @@
 3. Have Docker Compose installed (it comes packaged with Docker Desktop for Mac and Windows OS).
 4. Have the VSC Docker extension installed.
 
+> After following these steps, you should be able to Dockerize your project accordingly. To user Docker in this project specifically, refer to the instructions in the `README.md`.
+
