@@ -3,9 +3,15 @@
 * Login through email + password
     * password encryption
 * If necessary, redirect to account registration (account creation)
-    * email + password
-    * organization
+
 * Login message (nice to have)
+
+### User registration > `Registration Service`
+* Registration
+    * email + password
+    * first name, last name
+    * recovery questions, recovery answers,
+    * organization
 
 ### User settings > `Account Management Service`
 * Modify email, password, FN/LN, role
