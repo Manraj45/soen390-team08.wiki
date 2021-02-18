@@ -1,6 +1,7 @@
 # Table of Contents
 1. Setting up the project
     1. [Setting up Docker](https://github.com/nasaku898/soen390-team08/wiki/Setting-up-Docker)
+    1. [Setting up MySQL](https://github.com/nasaku898/soen390-team08/wiki/Setting-up-MySQL)
 2. Documentation
     1. Software Architecture Document
 
