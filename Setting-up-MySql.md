@@ -22,4 +22,4 @@
 # Creating a database
 1 - Open Workbench or MySQL terminal
 
-2 - create new database called `bike_erp`
+2 - Create new database called `bike_erp`
