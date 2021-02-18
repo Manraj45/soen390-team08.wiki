@@ -2,6 +2,7 @@
 * The `camelCase` coding convention is used for the following:
     * Variable names and function names within classes
 * Global variables are ALL CAPS and follow the snake_case coding convention.
+* Component start with capital letter
 * Imports should be separated into block, sorted alphabetically.
     * The first block should pertain to dependency imports
     * The second block should pertain to component imports
