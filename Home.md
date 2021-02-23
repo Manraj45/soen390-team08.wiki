@@ -8,7 +8,7 @@
     Version | Change log
     :------:|:----------:
     [1.0](https://drive.google.com/file/d/1jnr1o0qd1gR7T3ekih8p6cblADPAeF3S/view?usp=sharing)| First iteration of the document
-    [2.0](Software-Architecture-Document-Update.md)| Added the class diagrams
+    [2.0](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Added the class diagrams
 
     2. Testing Plan
 
