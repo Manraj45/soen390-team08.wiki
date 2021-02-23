@@ -1,0 +1,33 @@
+> The change logs can be found [here](https://github.com/nasaku898/soen390-team08/wiki)
+
+## Authentication Service
+
+### Class Diagram
+
+[[images/ClassDiagram-Authentication.png]]
+
+The `authentication_route` uses the `AuthentificationService`. This last class follows the `singleton` pattern. In fact, we utilize the singleton pattern to avoid having many instances of this service being created. Therefore whenever a class needs to use it, it will always be the same instance. The way we implemented is by making the constructor private thus not allowing the creation outside of this class. Next, we implemented a getter that will instantiate the singleton or return the instance that has already been created.
+
+The `AccountDao` is a class that interact with the `Account` model to fetch the information from the database.
+
+***
+
+## Registration
+
+### Class Diagram
+
+[[images/ClassDiagram-Registration.png]]
+
+The `registration_route` uses the `RegistrationService`. This last class follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`.
+
+Like the `AuthentificationService`, the `RegistrationService` deals with the `AccountDao`m which is a class that interact with the `Account` model to fetch the information from the database.
+
+***
+
+## Inventory
+
+### Class Diagram
+
+[[images/ClassDiagram-Inventory.png]]
+
+The `component_route` uses the `InventoryManagementService`. This last class deals with the `ComponentDao` which fetches the information from the database using the `Component` model.
