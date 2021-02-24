@@ -57,4 +57,6 @@ Payment Page
 
 Payment page allows the user to process a transaction of their recent order. This is page is accessible right after the user clicks on proceed on the order component or the order page.
 
+***
+
 ## Mobile mockups can be found [here](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile)).
