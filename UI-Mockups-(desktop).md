@@ -31,7 +31,7 @@ The users will also have the possibility to check out their transaction history,
 ## Ordering
 Ordering bicycles | Ordering components 
 :----------------:|:-------------------:
-[[images/desktop_order_bikes.png]] | [[images/desktop_order_components.png]]
+[[images/desktop_order_bikes.png]] | []
 
 Ordering bicycles is a functionality connecting the company with retailers, such that retailers will be able to order bicycles from the company through an interface, defining the bicycles according to the available components. Retailers can bulk order bikes from the company, which will subsequently create an Accounts Receivable invoice, complete with order number, content and calculated shipping.
 
