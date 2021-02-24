@@ -1,0 +1,9 @@
+Total                                                                                                                                                                                                   | 20 | 17
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -- | --
+\- User Stories Backlog: completeness, meaningfulness, respect to format/conventions                                                                                                                    | 3  | 3 
+\- Software Architecture: completeness of Domain Model, Component diagram                                                                                                                               | 3  | 3 
+\- Release Plan for Sprint #2: breakdown to sub-user stories, over/under-estimation of the number and difficulty (USP) of user stories, acceptance tests passed at the end of the next sprint           | 2  | 2 
+\- Risk Assessment and Management Plan                                                                                                                                                                  | 2  | 2 
+\- UI Prototypes: variety of prototypes, complexity of the UI, user story coverage                                                                                                                      | 4  | 4 
+\- Testing Plan: research on testing frameworks, evidence of successful installation/execution of testing frameworks                                                                                    | 2  | 1 
+\- Live presentation/Demo to the Product Owner: punctuality, communication skills, addressing comments/questions<br>(Will be ask to provide explanations about the code) + Docker with the running code | 4  | 2 

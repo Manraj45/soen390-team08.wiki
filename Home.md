@@ -1,1 +1,48 @@
-Welcome to the soen390-team08 wiki!
+# Table of Contents
+1. Setting up the project
+    1. [Setting up Docker](https://github.com/nasaku898/soen390-team08/wiki/Setting-up-Docker)
+    1. [Setting up MySQL](https://github.com/nasaku898/soen390-team08/wiki/Setting-up-MySQL)
+2. Documentation
+    1. Software Architecture Document
+
+    Version | Change log
+    :------:|:----------:
+    [Sprint 1](https://drive.google.com/file/d/1jnr1o0qd1gR7T3ekih8p6cblADPAeF3S/view?usp=sharing)| First iteration of the document
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Added the class diagrams
+
+    2. Testing Plan
+
+    Version | Change log
+    :------:|:----------:
+    [Sprint 1](https://drive.google.com/file/d/1l61jhw7a9Dp8OuWZ1AC6hvfhgfGV-rvh/view?usp=sharing) | First iteration of the document
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Testing-Plan-(Revision-2)) | Added list of current tests
+
+    3. Risk Management Plan
+
+    Version | Change log
+    :------:|:----------:
+    [Sprint 1](https://drive.google.com/file/d/1kdZC7zJ3FUO69XRYAhthQCrUGdhE6cl_/view?usp=sharing) | First iteration of the document
+
+    4. Bug Tracking Report    
+
+    Version | Change log
+    :------:|:----------:
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
+
+3. [Program Breakdown](https://github.com/nasaku898/soen390-team08/wiki/Program-Breakdown)
+4. Mockups
+    1. [Desktop Mockups](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(desktop))
+
+    Sprint | Change log
+    :-----:|:----------:
+    Sprint1 | Add mockups for Login, Registration, Account customization, Transaction history, Order bike, Order component, Permission management, and Inventory
+
+    2. [Mobile Mockups](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile))
+
+    Sprint | Change log
+    :-----:|:----------:
+    Sprint1 | Add mockups for Login and Registration
+
+5. Others
+    1. [Coding Convention](https://github.com/nasaku898/soen390-team08/wiki/Coding-Conventions)
+    2. [Review Methodology](https://github.com/nasaku898/soen390-team08/wiki/Review-Methdology)
