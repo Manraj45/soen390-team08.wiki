@@ -40,13 +40,13 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
     <th>Status</th>
   </tr>
   <tr>
-    <td>47</td>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/47">47</a></td>
     <td>After successful login, it doesn't redirect to home page.Solution, put authenticated state in redux container such that it will refresh the routing.</td>
     <td>High</td>
     <td>Done</td>
   </tr>
   <tr>
-     <td>49</td>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/69">69</a></td>
     <td>Database encoding issue causing test to fail</td>
     <td>Low</td>
     <td>In progress</td>
