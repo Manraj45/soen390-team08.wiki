@@ -1,4 +1,4 @@
-Bug Tracking Report
+# Bug Tracking Report
 
 **1\. Bug Tracking**
 
@@ -12,13 +12,13 @@ The bugs should be properly assigned to a developer when it is selected to be lo
 
 The bugs will be labelled based on how critical they are to the requirements or how visible they are to the users or how often the bugs occur. They will be categorized with the following labels:
 
-High: these bugs have high priority, high severity
+> High: these bugs have high priority, high severity
 
-Medium: low severity, high priority
+> Medium: low severity, high priority
 
-Low: high severity, low priority
+> Low: high severity, low priority
 
-Won't Fix: low severity, low priority
+> Won't Fix: low severity, low priority
 
 These labels should all be assigned on the moment of bug creation, in order to know the level of urgency that must be used when dealing with the bug. High priority bugs should likely be fixed during the current sprint, while others are up to the team to decide when to move them from the backlog.
 
@@ -32,55 +32,23 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
 
 **4\. Current Tracked Bugs**
 
-|
-
-**Issue No**
-
- |
-
-**Description**
-
- |
-
-**Classification**
-
- |
-
-**Status**
-
- |
-|
-
-47
-
- |
-
-After successful login, it doesn't redirect to home page.\
-Solution, put authenticated state in redux container such that it will refresh the routing.
-
- |
-
-High
-
- |
-
-Done
-
- |
-|
-
-69
-
- |
-
-Database encoding issue causing test to fail
-
- |
-
-Low
-
- |
-
-In progress
-
- |
+<table style="width:100%">
+  <tr>
+    <th>Issue No</th>
+    <th>Description</th>
+    <th>Classification</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>47</td>
+    <td>After successful login, it doesn't redirect to home page.Solution, put authenticated state in redux container such that it will refresh the routing.</td>
+    <td>High</td>
+    <td>Done</td>
+  </tr>
+  <tr>
+     <td>49</td>
+    <td>Database encoding issue causing test to fail</td>
+    <td>Low</td>
+    <td>In progress</td>
+  </tr>
+</table>
