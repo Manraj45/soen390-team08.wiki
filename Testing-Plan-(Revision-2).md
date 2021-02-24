@@ -16,25 +16,25 @@ Regression testing is also not discussed for this sprint, as all the tests that 
 
 The following links are to the relevant files related to testing that have been implemented in our project:
 
-Frontend Tests:
+# Frontend Tests:
 
-[Idle Timer Container](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/IdleTimerContainer/IdleTimerContainer.test.tsx)
+## [Idle Timer Container](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/IdleTimerContainer/IdleTimerContainer.test.tsx)
 1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
 2. Snapshot test to compare current render with a saved snapshot
 
-[Inventory](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/Inventory/Inventory.test.tsx)
+## [Inventory](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/Inventory/Inventory.test.tsx)
 
-[Login Page](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/LoginPage/LoginPage.test.tsx)
+## [Login Page](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/LoginPage/LoginPage.test.tsx)
 1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
 2. Snapshot test to compare current render with a saved snapshot
 
-[Registration](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/RegistrationPage/RegistrationPage.test.tsx)
+## [Registration](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/RegistrationPage/RegistrationPage.test.tsx)
 1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
 2. Snapshot test to compare current render with a saved snapshot
 
-Backend Tests:
+# Backend Tests:
 
-[Authentication Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/authenticationService.test.ts)
+## [Authentication Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/authenticationService.test.ts)
 
 Tests the authentication service to check the following cases:
 
@@ -54,7 +54,7 @@ Generating new access token:
 * Refresh token is invalid
 * New access token generated successfully 
 
-[Registration Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
+## [Registration Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
 
 Tests the registration service to check the following cases:
 
@@ -63,4 +63,4 @@ Tests the registration service to check the following cases:
 * Correct name, incorrect password and correct email
 * Correct name, correct password and incorrect email
 
-[Inventory Service]()()
+## [Inventory Service]()()
