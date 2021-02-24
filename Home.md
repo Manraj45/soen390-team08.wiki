@@ -22,6 +22,12 @@
     :------:|:----------:
     [1.0](https://drive.google.com/file/d/1kdZC7zJ3FUO69XRYAhthQCrUGdhE6cl_/view?usp=sharing) | First iteration of the document
 
+    4. Bug Tracking Report    
+
+    Version | Change log
+    :------:|:----------:
+    [1.0](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
+
 3. [Program Breakdown](https://github.com/nasaku898/soen390-team08/wiki/Program-Breakdown)
 4. Mockups
     1. [Desktop Mockups](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(desktop))
