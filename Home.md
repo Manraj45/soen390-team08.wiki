@@ -7,27 +7,27 @@
 
     Version | Change log
     :------:|:----------:
-    [1.0](https://drive.google.com/file/d/1jnr1o0qd1gR7T3ekih8p6cblADPAeF3S/view?usp=sharing)| First iteration of the document
-    [2.0](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Added the class diagrams
+    [Sprint 1](https://drive.google.com/file/d/1jnr1o0qd1gR7T3ekih8p6cblADPAeF3S/view?usp=sharing)| First iteration of the document
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Added the class diagrams
 
     2. Testing Plan
 
     Version | Change log
     :------:|:----------:
-    [1.0](https://drive.google.com/file/d/1l61jhw7a9Dp8OuWZ1AC6hvfhgfGV-rvh/view?usp=sharing) | First iteration of the document
-    [2.0](https://github.com/nasaku898/soen390-team08/wiki/Testing-Plan-(Revision-2)) | Added list of current tests
+    [Sprint 1](https://drive.google.com/file/d/1l61jhw7a9Dp8OuWZ1AC6hvfhgfGV-rvh/view?usp=sharing) | First iteration of the document
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Testing-Plan-(Revision-2)) | Added list of current tests
 
     3. Risk Management Plan
 
     Version | Change log
     :------:|:----------:
-    [1.0](https://drive.google.com/file/d/1kdZC7zJ3FUO69XRYAhthQCrUGdhE6cl_/view?usp=sharing) | First iteration of the document
+    [Sprint 1](https://drive.google.com/file/d/1kdZC7zJ3FUO69XRYAhthQCrUGdhE6cl_/view?usp=sharing) | First iteration of the document
 
     4. Bug Tracking Report    
 
     Version | Change log
     :------:|:----------:
-    [1.0](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
 
 3. [Program Breakdown](https://github.com/nasaku898/soen390-team08/wiki/Program-Breakdown)
 4. Mockups
