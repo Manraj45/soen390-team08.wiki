@@ -36,6 +36,7 @@
     Sprint | Change log
     :-----:|:----------:
     Sprint1 | Add mockups for Login, Registration, Account customization, Transaction history, Order bike, Order component, Permission management, and Inventory
+    Sprint2 | Adding new mockup for the ordering component page and adding new payment mockup 
 
     2. [Mobile Mockups](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile))
 
