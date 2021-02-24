@@ -19,12 +19,18 @@ The following links are to the relevant files related to testing that have been 
 Frontend Tests:
 
 [Idle Timer Container](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/IdleTimerContainer/IdleTimerContainer.test.tsx)
+1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
+2. Snapshot test to compare current render with a saved snapshot
 
 [Inventory](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/Inventory/Inventory.test.tsx)
 
 [Login Page](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/LoginPage/LoginPage.test.tsx)
+1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
+2. Snapshot test to compare current render with a saved snapshot
 
 [Registration](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/RegistrationPage/RegistrationPage.test.tsx)
+1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
+2. Snapshot test to compare current render with a saved snapshot
 
 Backend Tests:
 
