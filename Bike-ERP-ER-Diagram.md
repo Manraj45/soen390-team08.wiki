@@ -3,7 +3,7 @@
 
 Like shown in the image, the Bike is composed of many tables.
 
-### `component`
+### component
 
 The table `component`'s primary key is `component_id`, it is an auto-incrementing `int`.
 
@@ -25,7 +25,7 @@ There rest of the attributes are of type `ENUM`:
     * `MEDIUM`
     * `LARGE`
 
-### `component_location`
+### component_location
 
 This table only has two attributes:
 * `component_id`, an `int`
@@ -33,7 +33,7 @@ This table only has two attributes:
 
 The primary key of this table is a superkey composed of the two attributes.
 
-### `bike`
+### bike
 
 The primary key of this table is `bike_id`. This attribute is stored as an auto-incrementing `int`.
 
@@ -50,7 +50,7 @@ Lastly, the `size` of type `ENUM`:
 * `MEDIUM`
 * `SMALL`
 
-### `frame`
+### frame
 
 The primary key is the `frame_id`. It is an auto-incrementing `int`. This key references the `component_id` from the `component` table.
 
@@ -59,7 +59,7 @@ The `frame_type` is an `ENUM`:
 * `TOURING`
 * `MOUNTAIN`
 
-### `handle`
+### handle
 
 The primary key is the `handle_id`. It is an auto-incrementing `int`. This key references the `handle_id` from the `handle` table.
 
@@ -68,7 +68,7 @@ The `handle_type` is an `ENUM`:
 * `BULLHORN`
 * `DROP`
 
-### `wheel`
+### wheel
 
 The primary key is the `wheel_id`. It is an auto-incrementing `int`. This key references the `wheel_id` from the `wheel` table.
 
@@ -77,7 +77,7 @@ The `wheel_type` is an `ENUM`:
 * `TOURING`
 * `MOUNTAIN`
 
-### `seat`
+### seat
 
 The primary key is the `seat_id`. It is an auto-incrementing `int`. This key references the `seat_id` from the `seat` table.
 
@@ -85,7 +85,7 @@ The `seat_type` is an `ENUM`:
 * `PERFORMANCE`
 * `CUSHIONED`
 
-### `drive_train`
+### drive_train
 
 The primary key is the `drive_train_id`. It is an auto-incrementing `int`. This key references the `drive_train_id` from the `drive_train` table.
 
@@ -95,7 +95,7 @@ The `drive_train_type` is an `ENUM`:
 * `ADVANCED`
 * `EXPERT`
 
-### `composed_of`
+### composed_of
 
 The table `composed_of` is a table that references the IDs of the following:
 * `bike`
@@ -135,7 +135,7 @@ The rest of the attributes are normal attributes that are a `TINYTEXT`:
 
 The Account Payable relation is represented as multiple tables in the database.
 
-### `account_payable`
+### account_payable
 
 The primary key of the `account_payable` table is the `account_payable_id` which is an auto-incrementing `int`.
 
@@ -144,7 +144,7 @@ There are three other attributes in this table:
 * `payable_date`, a `datetime`
 * `account_id` that references `account_id` from the `account` table.
 
-### `transaction_item`
+### transaction_item
 
 The primary key of the `transaction_item` is `transaction_id`, which is an auto-incrementing `int`.
 
@@ -153,7 +153,7 @@ These are the other attributes composing this table:
 * `quantity_bought`, an `int`
 * `component_id`, an `int` that references the `component_id` of the table `component`.
 
-### `consist_of`
+### consist_of
 
 The primary key of the `consist_of` table is the the `transaction_id` which is an `int` that references the `transaction_id` of the `transaction_item` table.
 
