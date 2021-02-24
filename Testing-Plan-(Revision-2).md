@@ -36,6 +36,24 @@ Backend Tests:
 
 [Authentication Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/authenticationService.test.ts)
 
+Tests the authentication service to check the following cases:
+
+Login:
+
+* Correct password and email
+* Incorrect password and correct email
+* Correct password and incorrect email
+
+Logout:
+
+* Logout Successfully
+
+Generating new access token:
+
+* Refresh token is null
+* Refresh token is invalid
+* New access token generated successfully 
+
 [Registration Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
 
 Tests the registration service to check the following cases:
