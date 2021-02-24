@@ -29,7 +29,12 @@
     :------:|:----------:
     [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
 
-    5. [E/R Diagrams](https://github.com/nasaku898/soen390-team08/wiki/Bike-ERP-ER-Diagram)
+    5. E/R Diagrams
+
+    Version | Change log
+    :------:|:----------:
+    [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bike-ERP-ER-Diagram) | Second iteration of the document
+
 
 3. [Program Breakdown](https://github.com/nasaku898/soen390-team08/wiki/Program-Breakdown)
 4. Mockups
