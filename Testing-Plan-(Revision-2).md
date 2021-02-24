@@ -15,3 +15,21 @@ Regression testing is also not discussed for this sprint, as all the tests that 
 **3. Completed Tests**
 
 The following links are to the relevant files related to testing that have been implemented in our project:
+
+Frontend Tests:
+
+[Idle Timer Container](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/IdleTimerContainer/IdleTimerContainer.test.tsx)
+
+[Inventory](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/Inventory/Inventory.test.tsx)
+
+[Login Page](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/LoginPage/LoginPage.test.tsx)
+
+[Registration](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/RegistrationPage/RegistrationPage.test.tsx)
+
+Backend Tests:
+
+[Authentication Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/authenticationService.test.ts)
+
+[Registration Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
+
+[Inventory Service]()()
