@@ -50,4 +50,11 @@ The inventory page will allow the company to keep track of their factory product
 
 ***
 
+## Payment
+Payment Page
+:--------------------:
+[[images/desktop_payment.png]]
+
+Payment page allows the user to process a transaction of their recent order. This is page is accessible right after the user clicks on proceed on the order component or the order page.
+
 ## Mobile mockups can be found [here](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile)).
