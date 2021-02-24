@@ -38,4 +38,11 @@ Backend Tests:
 
 [Registration Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
 
+Tests the registration service to check the following cases:
+
+* Correct name, password and email
+* Incorrect name, correct password and correct email
+* Correct name, incorrect password and correct email
+* Correct name, correct password and incorrect email
+
 [Inventory Service]()()
