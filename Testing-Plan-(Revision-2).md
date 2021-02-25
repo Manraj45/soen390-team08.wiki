@@ -1,6 +1,6 @@
 **1. Current Testing**
 
-The first phase of our testing plan consists of implementing unit tests as features are developed. These tests can be found in the second section of this report listing the completed tests. The purpose of these unit tests is to implement white box testing and ensuring that core functions execute and returned the planned data or appropriate errors. These have been implemented using Jest for both the frontend and backend of the project.
+The first phase of our testing plan consists of implementing unit tests as features are developed. These tests can be found in the second section of this report listing the completed tests. The purpose of these unit tests is to implement white box testing and ensuring that core functions execute and returned the planned data or appropriate errors. These have been implemented using Jest for both the frontend and backend of the project. We have also including testing with Enzyme in conjunction with Jest in order to be able to use assertions in our unit tests
 
 Another type of testing that is currently in progress is user interface testing using Jest. This has been implemented through snapshot testing. This type of testing involves taking a snapshot of the current UI page once the page has been deemed finalized. When the test is run, a new snapshot is taken of the page and compared to the uploaded standard. The test fails if there are any unexpected changes to the UI.
 
