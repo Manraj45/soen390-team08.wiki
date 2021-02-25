@@ -63,4 +63,11 @@ Tests the registration service to check the following cases:
 * Correct name, incorrect password and correct email
 * Correct name, correct password and incorrect email
 
-## [Inventory Service]()()
+## [Inventory Service]()
+
+Tests the inventory management service to check the following cases, on several combinations of the following:
+
+* Invalid identification number input when fetching components
+* Not a number input for identification when fetching components
+* Invalid quantity number input when fetching components
+* Not a number input for quantity when fetching components
