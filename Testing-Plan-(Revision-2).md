@@ -24,11 +24,6 @@ The following user stories passed their user acceptance tests and have been clos
     <th>Date</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-<tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/2">2</a></td>
     <td><ul>User can view the inventory</ul>
         <ul>User can track the quantity available of the inventory</ul>
