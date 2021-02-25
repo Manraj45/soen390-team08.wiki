@@ -41,7 +41,7 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
   </tr>
   <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/47">47</a></td>
-    <td>After successful login, it doesn't redirect to home page.Solution, put authenticated state in redux container such that it will refresh the routing.</td>
+    <td>After successful login, it doesn't redirect to home page. Solution, put authenticated state in redux container such that it will refresh the routing.</td>
     <td>High</td>
     <td>Done</td>
   </tr>
@@ -53,8 +53,8 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
   </tr>
 <tr>
      <td><a href="https://github.com/nasaku898/soen390-team08/issues/49">49</a></td>
-    <td>Right now, whether you succeed of registering or not, the backend always return a status 200
-In addition, the default console log message is always "email already exist", maybe specify exactly what they are.</td>
+    <td>Right now, whether you succeed to register or not, the backend always return a status 200
+In addition, the default console log message is always "email already exist", maybe specify exactly what the error is.</td>
     <td>Medium</td>
     <td>Done</td>
   </tr>
@@ -62,6 +62,6 @@ In addition, the default console log message is always "email already exist", ma
      <td><a href="https://github.com/nasaku898/soen390-team08/issues/69">69</a></td>
     <td>Database encoding issue causing test to fail</td>
     <td>Low</td>
-    <td>In progress</td>
+    <td>Done</td>
   </tr>
 </table>
