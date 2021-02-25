@@ -12,7 +12,43 @@ Further unit and user interface testing will be implemented in the next sprints 
 
 Regression testing is also not discussed for this sprint, as all the tests that have been written for this sprint, and therefore, there are no previous tests to look at and ensure that they all still pass.
 
-**3. Completed Tests**
+**3. Accepted User Stories and Tests**
+
+The following user stories passed their user acceptance tests and have been closed:
+
+<table style="width:100%">
+  <tr>
+    <th>Feature Number</th>
+    <th>Test Procedure</th>
+    <th>Reviewers</th>
+    <th>Date</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+<tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/2">2</a></td>
+    <td><ul>User can view the inventory</ul>
+        <ul>User can track the quantity available of the inventory</ul>
+        <ul>User can view the location of the inventory</ul></td>
+    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Lauren Lim</ul><ul>Daniela Venuta</ul></td>
+    <td> February 24th, 2020</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/9">9</a></td>
+    <td>
+        <ul>The system monitors user activity</ul>
+        <ul>The system logs out the current user after a certain amount of time</ul>
+        <ul>The system saves the activity that the user was working on before being logged out.</ul></td>
+    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
+    <td>February 19th, 2020</td>
+  </tr>
+  
+</table>
+
+**4. Completed Tests**
 
 The following links are to the relevant files related to testing that have been implemented in our project:
 
