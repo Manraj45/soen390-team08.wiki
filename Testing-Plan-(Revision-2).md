@@ -65,7 +65,7 @@ Tests the registration service to check the following cases:
 * Correct name, incorrect password and correct email
 * Correct name, correct password and incorrect email
 
-## [Inventory Service]()
+## [Inventory Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/inventoryService.test.ts)
 
 Tests the inventory management service to check the following cases, on several combinations of the following:
 
