@@ -51,4 +51,10 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
     <td>Low</td>
     <td>In progress</td>
   </tr>
+<tr>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/71">71</a></td>
+    <td>Unit test on authentication service failing</td>
+    <td>Medium</td>
+    <td>Done</td>
+  </tr>
 </table>
