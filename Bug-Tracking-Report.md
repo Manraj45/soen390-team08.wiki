@@ -57,4 +57,11 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
     <td>Medium</td>
     <td>Done</td>
   </tr>
+<tr>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/49">49</a></td>
+    <td>Right now, whether you succeed of registering or not, the backend always return a status 200
+In addition, the default console log message is always "email already exist", maybe specify exactly what they are.</td>
+    <td>Medium</td>
+    <td>Done</td>
+  </tr>
 </table>
