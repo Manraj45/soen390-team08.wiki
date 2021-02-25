@@ -53,7 +53,7 @@ When a developer judges that a bug in progress is fixed, it should be moved to t
   </tr>
 <tr>
      <td><a href="https://github.com/nasaku898/soen390-team08/issues/49">49</a></td>
-    <td>Right now, whether you succeed to register or not, the backend always return a status 200
+    <td>Right now, whether you succeed to register or not, the backend always return a status 200.
 In addition, the default console log message is always "email already exist", maybe specify exactly what the error is.</td>
     <td>Medium</td>
     <td>Done</td>
