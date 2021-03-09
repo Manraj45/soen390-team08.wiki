@@ -64,4 +64,11 @@ In addition, the default console log message is always "email already exist", ma
     <td>Low</td>
     <td>Done</td>
   </tr>
+ <tr>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/95">95</a></td>
+    <td>User can access order and inventory page without logging in and user not redirected when inactive</td>
+    <td>High</td>
+    <td>Done</td>
+  </tr>
+
 </table>
