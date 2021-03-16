@@ -4,7 +4,7 @@
 
 ### Class Diagram
 
-[[images/ClassDiagram-Authentication.png]]
+[[images/ClassDiagrams-AuthentificationService.png]]
 
 The `authentication_route` uses the `AuthentificationService`. This last class follows the `singleton` pattern. In fact, we utilize the singleton pattern to avoid having many instances of this service being created. Therefore whenever a class needs to use it, it will always be the same instance. The way we implemented is by making the constructor private thus not allowing the creation outside of this class. Next, we implemented a getter that will instantiate the singleton or return the instance that has already been created.
 
@@ -16,7 +16,7 @@ The `AccountDao` is a class that interact with the `Account` model to fetch the 
 
 ### Class Diagram
 
-[[images/ClassDiagram-Registration.png]]
+[[images/ClassDiagrams-RegistrationService.png]]
 
 The `registration_route` uses the `RegistrationService`. This last class follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`.
 
@@ -28,7 +28,7 @@ Like the `AuthentificationService`, the `RegistrationService` deals with the `Ac
 
 ### Class Diagram
 
-[[images/ClassDiagram-Inventory.png]]
+[[images/ClassDiagrams-InventoryManagementService.png]]
 
 The `component_route` uses the `InventoryManagementService`. This last class deals with the `ComponentDao` which fetches the information from the database using the `Component` model.
 
