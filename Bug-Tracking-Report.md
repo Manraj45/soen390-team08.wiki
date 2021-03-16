@@ -70,5 +70,11 @@ In addition, the default console log message is always "email already exist", ma
     <td>High</td>
     <td>Done</td>
   </tr>
+ <tr>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/122">95</a></td>
+    <td>User should not be able to change their own role</td>
+    <td>Low</td>
+    <td>Done</td>
+  </tr>
 
 </table>
