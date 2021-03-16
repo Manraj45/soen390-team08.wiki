@@ -17,6 +17,7 @@
     :------:|:----------:
     [Sprint 1](https://drive.google.com/file/d/1l61jhw7a9Dp8OuWZ1AC6hvfhgfGV-rvh/view?usp=sharing) | First iteration of the document
     [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Testing-Plan-(Revision-2)) | Added list of current tests
+    [Sprint 3](https://github.com/nasaku898/soen390-team08/wiki/Testing-Plan-(Revision-2)) | Added new tests
 
     3. Risk Management Plan
 
