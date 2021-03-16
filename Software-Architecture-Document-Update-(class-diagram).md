@@ -10,7 +10,7 @@ The `authentication_route` uses the `AuthentificationService`. This last class f
 
 The `AccountDao` is a class that interact with the `Account` model to fetch the information from the database.
 
-***
+---
 
 ## Registration
 
@@ -22,7 +22,7 @@ The `registration_route` uses the `RegistrationService`. This last class follows
 
 Like the `AuthentificationService`, the `RegistrationService` deals with the `AccountDao`m which is a class that interact with the `Account` model to fetch the information from the database.
 
-***
+---
 
 ## Inventory
 
@@ -31,3 +31,34 @@ Like the `AuthentificationService`, the `RegistrationService` deals with the `Ac
 [[images/ClassDiagram-Inventory.png]]
 
 The `component_route` uses the `InventoryManagementService`. This last class deals with the `ComponentDao` which fetches the information from the database using the `Component` model.
+
+---
+
+## Account Management
+
+### Class Diagram
+
+[[images/ClassDiagram-AccountManagement.png]]
+
+The `account_management_route` uses the `AccountManagementService`. This last class deals with the `AccountDao` which fetches the information from the database using the `Account` model.
+
+---
+
+## Accounting
+
+### Class Diagram
+
+[[images/ClassDiagram-Accounting.png]]
+
+The `accounting_routes` uses the `AccountingService`. This last class deals with the `AccountPayableDao` which fetches the information from the database using the `AccountPayable` model.
+In addition, this class deals with the `AccountReceivableDao` which fetches the information from the database using the `AccountReceivable` model.
+
+---
+
+## Bike Order
+
+### Class Diagram
+
+[[images/ClassDiagram-BikeOrder.png]]
+
+The `bike_routes` uses the `BikeOrderService`. This last class deals with the `BikeDao` which fetches the information from the database using the `Bike` model.
