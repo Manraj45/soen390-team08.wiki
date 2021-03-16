@@ -107,12 +107,16 @@ Tests the inventory management service to check the following cases, on several 
 
 ## [Accounting Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountingService/accountingService.test.ts)
 
+Tests the accounting service to check the following cases, on several combinations of the following:
+
 * Create account payable successfully
 * Get account payables for user successfully
 * Create account receivable
 * Get account receivable successfully
 
 ## [Account Management Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountManagementService/AccountManagementService.test.ts)
+
+Tests the account management service to check the following cases, on several combinations of the following:
 
 * Updating user role with valid role and email
 * Updating user role with invalid role and valid email
