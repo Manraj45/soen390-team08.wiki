@@ -104,3 +104,7 @@ Tests the inventory management service to check the following cases, on several 
 * Not a number input for identification when fetching components
 * Invalid quantity number input when fetching components
 * Not a number input for quantity when fetching components
+
+## [Accounting Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountingService/accountingService.test.ts)
+
+## [Account Management Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountManagementService/AccountManagementService.test.ts)
