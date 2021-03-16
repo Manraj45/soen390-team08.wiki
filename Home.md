@@ -38,6 +38,7 @@
     Version | Change log
     :------:|:----------:
     [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bike-ERP-ER-Diagram) | Second iteration of the document
+    [Sprint 3](https://github.com/nasaku898/soen390-team08/wiki/Bike-ERP-ER-Diagram) | Removed, Added and Updated ER Diagram
 
 
 3. [Program Breakdown](https://github.com/nasaku898/soen390-team08/wiki/Program-Breakdown)
