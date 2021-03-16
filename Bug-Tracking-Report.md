@@ -76,5 +76,12 @@ In addition, the default console log message is always "email already exist", ma
     <td>Low</td>
     <td>Done</td>
   </tr>
+ <tr>
+     <td><a href="https://github.com/nasaku898/soen390-team08/issues/107">107</a></td>
+    <td>Implement system timezone</td>
+    <td>Low</td>
+    <td>In Progress</td>
+  </tr>
+
 
 </table>
