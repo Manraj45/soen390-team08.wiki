@@ -107,9 +107,9 @@ Tests the inventory management service to check the following cases, on several 
 
 ## [Accounting Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountingService/accountingService.test.ts)
 
-## [Account Management Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountManagementService/AccountManagementService.test.ts)
-
 * create account payable successfully
 * get account payables for user successfully
 * create account receivable
 * get account receivable successfully
+
+## [Account Management Service](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/accountManagementService/AccountManagementService.test.ts)
