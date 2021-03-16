@@ -1,5 +1,5 @@
 # Bike Representation in Database
-![Bike E/R](https://cdn.discordapp.com/attachments/484102130286854144/812456386172157982/ER_Diagrams.png)
+![Bike E/R](https://cdn.discordapp.com/attachments/484102130286854144/821511667946487828/bike_er.png)
 
 Like shown in the image, the Bike is composed of many tables.
 
@@ -160,8 +160,8 @@ The primary key of the `consist_of` table is the the `transaction_id` which is a
 The other attribute in this table is the `account_payable_id` which is an `int` that references the `account_payable_id` of the `account_payable` table.
 
 # Account Receivable Representation in Database
-![Account Receivable](https://cdn.discordapp.com/attachments/484102130286854144/812456392312881152/AccountReceivable.png)
+![Account Receivable](https://cdn.discordapp.com/attachments/484102130286854144/821511127803363348/Account_receivable.png)
 
 The primary key is the `account_receivable`, which is an auto-incrementing `int`.
 
-The other attribute of this table is the `bike_id` which references the primary key of the table `bike`.
+The other attribute of this table is the `email` , `total` and `payable_date`
