@@ -42,7 +42,7 @@ Ordering components is an internal functionality called upon from the company to
 ## Miscellanious
 Permission management | Inventory
 :--------------------:|:---------:
-[[images/desktop_permission_management.png]] | [[images/desktop_inventory.png]]
+[[images/desktop_permissions_managements.png]] | [[images/desktop_inventory.png]]
 
 Permission management allows the manager of the company to add or restrict permissions to the employees also using the ERP, should they want to make component orders, manage invoices, change the configuration of automated emails, or more.
 
