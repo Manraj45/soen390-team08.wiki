@@ -65,6 +65,10 @@ The following links are to the relevant files related to testing that have been 
 1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
 2. Snapshot test to compare current render with a saved snapshot
 
+## [Order Bike (Sprint 3)](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/src/test/OrderBikePage/orderBike.test.tsx)
+1. Test if the component can render without crashing by creating a shallow render with `Enzyme`
+2. Snapshot test to compare current render with a saved snapshot
+
 # Backend Tests:
 
 ## [Authentication Service (Sprint 2)](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/authenticationService.test.ts)
