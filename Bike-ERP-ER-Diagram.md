@@ -166,7 +166,7 @@ The primary key is the `account_receivable`, which is an auto-incrementing `int`
 
 The other attribute of this table is the `email` , `total` and `payable_date`
 
-# Account Representation in Database
+# User Logs Representation in Database
 ![User Logs E/R](https://cdn.discordapp.com/attachments/576241136079863838/821877731561570304/User_Logs.png)
 
 The `user_logs` entity is constituted attributes `log_id` which is an auto-incrementing primary key, `email`, `activity` and `timestamp`.
