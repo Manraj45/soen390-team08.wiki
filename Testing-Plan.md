@@ -126,3 +126,13 @@ Tests the account management service to check the following cases, on several co
 * Updating user role with invalid role and valid email
 * Updating user role with valid role and invalid email
 * Updating user role of the current user
+
+## [Bike Order Service (Sprint 3)](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/bikeOrderService/bikeOrderService.test.ts)
+
+Tests the bike order service to check the following cases, on several combinations of the following:
+
+* Updating/create bike  
+* Verify valid data type for quantity
+* Verify valid data type for price
+* Verify positive quantity
+* Verify positive price
