@@ -69,5 +69,6 @@ The `bike_routes` uses the `BikeOrderService`. The `BikeOrderService` follows th
 
 ### Class Diagram
 
+![User Log](https://cdn.discordapp.com/attachments/510590723553492992/821899391509463040/unknown.png)
 
 The `user_log_routes` uses the `UserLogService`. The `UserLogService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `UserLogDao` which fetches the information from the database using the `Bike` model. `BikeOrderService`, `AccountManagementService`. `RegistrationService` and `AccountingService` use the `UserLogService`.
