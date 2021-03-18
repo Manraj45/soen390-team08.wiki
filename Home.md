@@ -9,7 +9,7 @@
     :------:|:----------:
     [Sprint 1](https://drive.google.com/file/d/1jnr1o0qd1gR7T3ekih8p6cblADPAeF3S/view?usp=sharing)| First iteration of the document
     [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Added the class diagrams
-    [Sprint 3](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Updated the Authentification, Registration and Inventory Manegement class diagrams and added new ones
+    [Sprint 3](https://github.com/nasaku898/soen390-team08/wiki/Software-Architecture-Document-Update-(class-diagram))| Updated the Authentification, Registration and Inventory Management class diagrams and added new ones
 
     2. Testing Plan
 
