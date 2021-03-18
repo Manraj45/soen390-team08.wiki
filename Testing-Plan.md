@@ -29,7 +29,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can track the quantity available of the inventory</ul>
         <ul>User can view the location of the inventory</ul></td>
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Lauren Lim</ul><ul>Daniela Venuta</ul></td>
-    <td> February 24th, 2020</td>
+    <td> February 24th, 2020 (Sprint 2)</td>
   </tr>
   <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/9">9</a></td>
@@ -38,14 +38,14 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>The system logs out the current user after a certain amount of time</ul>
         <ul>The system saves the activity that the user was working on before being logged out.</ul></td>
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
-    <td>February 19th, 2020</td>
+    <td>February 19th, 2020 (Sprint 2)</td>
   </tr>
    <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/4">4</a></td>
     <td>
         <ul>User can track all financials</ul>
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
-    <td>March 17th, 2020</td>
+    <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
  <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/7">7</a></td>
@@ -54,7 +54,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can audit trails</ul>
         <ul>User can track accountability</ul>
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul></td>
-    <td>March 17th, 2020</td>
+    <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
    <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/6">6</a></td>
@@ -63,7 +63,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can audit trails</ul>
         <ul>The system modifies the role of the users</ul>
     <td><ul>Simon Lim</ul><ul>Samuel Huang</ul></td>
-    <td>March 17th, 2020</td>
+    <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
    <tr>
     <td><a href="https://github.com/nasaku898/soen390-team08/issues/1">1</a></td>
@@ -72,7 +72,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can create new list of material</ul>
         <ul>System displays the material needed for a part</ul>
     <td><ul>Simon Lim</ul><ul>Samuel Huang</ul></td>
-    <td>March 17th, 2020</td>
+    <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
 </table>
 
