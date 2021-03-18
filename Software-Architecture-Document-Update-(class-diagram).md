@@ -62,3 +62,13 @@ In addition, the `AccountingService` deals with the `AccountReceivableDao` which
 [[images/ClassDiagram-BikeOrder.png]]
 
 The `bike_routes` uses the `BikeOrderService`. The `BikeOrderService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `BikeDao` which fetches the information from the database using the `Bike` model.
+
+---
+
+## User Logs
+
+### Class Diagram
+
+[[images/ClassDiagram-BikeOrder.png]]
+
+The `user_log_routes` uses the `UserLogService`. The `UserLogService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `UserLogDao` which fetches the information from the database using the `Bike` model. `BikeOrderService`, `AccountManagementService`. `RegistrationService` and `AccountingService` use the `UserLogService`.
