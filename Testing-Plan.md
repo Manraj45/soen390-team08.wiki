@@ -40,7 +40,40 @@ The following user stories passed their user acceptance tests and have been clos
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
     <td>February 19th, 2020</td>
   </tr>
-  
+   <tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/4">4</a></td>
+    <td>
+        <ul>User can track all financials</ul>
+    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
+    <td>March 17th, 2020</td>
+  </tr>
+ <tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/7">7</a></td>
+    <td>
+        <ul>User can access logs</ul>
+        <ul>User can audit trails</ul>
+        <ul>User can track accountability</ul>
+    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><</td>
+    <td>March 17th, 2020</td>
+  </tr>
+   <tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/6">6</a></td>
+    <td>
+        <ul>Admin accesses the "role assignment" page</ul>
+        <ul>User can audit trails</ul>
+        <ul>The system modifies the role of the users</ul>
+    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul><</td>
+    <td>March 17th, 2020</td>
+  </tr>
+   <tr>
+    <td><a href="https://github.com/nasaku898/soen390-team08/issues/1">1</a></td>
+    <td>
+        <ul>User can view the material list</ul>
+        <ul>User can create new list of material</ul>
+        <ul>System displays the material needed for a part</ul>
+    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul><</td>
+    <td>March 17th, 2020</td>
+  </tr>
 </table>
 
 **4. Completed Tests**
