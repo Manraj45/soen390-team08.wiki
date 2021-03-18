@@ -53,7 +53,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can access logs</ul>
         <ul>User can audit trails</ul>
         <ul>User can track accountability</ul>
-    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><</td>
+    <td><ul>Simon Lim</ul><ul>Manraj Rai</ul></td>
     <td>March 17th, 2020</td>
   </tr>
    <tr>
@@ -62,7 +62,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>Admin accesses the "role assignment" page</ul>
         <ul>User can audit trails</ul>
         <ul>The system modifies the role of the users</ul>
-    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul><</td>
+    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul></td>
     <td>March 17th, 2020</td>
   </tr>
    <tr>
@@ -71,7 +71,7 @@ The following user stories passed their user acceptance tests and have been clos
         <ul>User can view the material list</ul>
         <ul>User can create new list of material</ul>
         <ul>System displays the material needed for a part</ul>
-    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul><</td>
+    <td><ul>Simon Lim</ul><ul>Samuel Huang</ul></td>
     <td>March 17th, 2020</td>
   </tr>
 </table>
