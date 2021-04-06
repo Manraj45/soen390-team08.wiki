@@ -100,4 +100,40 @@ In addition, the default console log message is always "email already exist", ma
     <td>High</td>
     <td>Done</td>
   </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/176">176</a></td>
+    <td>Account payable showing the quantity in stock and not the quantity bought</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/148">148</a></td>
+    <td>Negative quantity are accepted in order bike</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/149">149</a></td>
+    <td>Order component accept quantity of 0 in frontend</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/150">150</a></td>
+    <td>Order component and bike quantity field is inconsistent</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/182">182</a></td>
+    <td>When token dies and try to make a request, backend crashes</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
+<tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/183">183</a></td>
+    <td>When authentication token fails the user is not redirected to login page</td>
+    <td>High</td>
+    <td>In progress</td>
+  </tr>
 </table>
