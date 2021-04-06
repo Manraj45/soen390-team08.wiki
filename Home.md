@@ -31,7 +31,7 @@
     :------:|:----------:
     [Sprint 2](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | First iteration of the document
     [Sprint 3](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | Added bugs from sprint 3
-
+    [Sprint 4](https://github.com/nasaku898/soen390-team08/wiki/Bug-Tracking-Report) | Added bugs from sprint 4
 
     5. E/R Diagrams
 
