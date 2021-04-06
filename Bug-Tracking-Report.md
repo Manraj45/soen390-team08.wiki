@@ -80,7 +80,7 @@ In addition, the default console log message is always "email already exist", ma
      <td><a href="https://github.com/nasaku898/soen390-team08/issues/107">107</a></td>
     <td>Implement system timezone</td>
     <td>Low</td>
-    <td>In Progress</td>
+    <td>Done</td>
   </tr>
  <tr>
      <td><a href="https://github.com/nasaku898/soen390-team08/issues/125">125</a></td>
@@ -88,5 +88,16 @@ In addition, the default console log message is always "email already exist", ma
     <td>Low</td>
     <td>Done</td>
   </tr>
-
+ <tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/159">159</a></td>
+    <td>Duplicates value in the account receivable</td>
+    <td>High</td>
+    <td>Done</td>
+  </tr>
+ <tr>
+     <td><a href="https://github.com/Manraj45/soen390-team08/issues/151">151</a></td>
+    <td>Account payable displaying component id instead of transaction item id</td>
+    <td>High</td>
+    <td>Done</td>
+  </tr>
 </table>
