@@ -128,7 +128,7 @@ Generating new access token:
 * Refresh token is invalid
 * New access token generated successfully 
 
-## [Registration Service (Sprint 2)](https://github.com/nasaku898/soen390-team08/blob/development/bike-erp/backend/src/test/services/authenticationService/registrationService.test.ts)
+## [Registration Service (Sprint 2)](https://github.com/Manraj45/soen390-team08/blob/development/bike-erp/backend/src/test/services/registrationService/registrationService.test.ts)
 
 Tests the registration service to check the following cases:
 
@@ -174,7 +174,7 @@ Tests the bike order service to check the following cases, on several combinatio
 * Verify positive quantity
 * Verify positive price
 
-## [Reporting Service (Sprint 3)](https://github.com/Manraj45/soen390-team08/blob/development/bike-erp/backend/src/test/services/reportingService/reportingService.test.ts)
+## [Reporting Service (Sprint 4)](https://github.com/Manraj45/soen390-team08/blob/development/bike-erp/backend/src/test/services/reportingService/reportingService.test.ts)
 
 Tests the reporting service to check the following cases, on several combinations of the following:
 
