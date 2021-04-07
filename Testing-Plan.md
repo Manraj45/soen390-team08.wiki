@@ -187,3 +187,6 @@ Expenses Report:
 * Verify if the end date is entered
 * Verify if the start date is greater than end date
 * Verify if we can fetch the information
+
+Test Coverage:
+![Code Coverage](https://cdn.discordapp.com/attachments/484102130286854144/829433375995461734/unknown.png)
