@@ -104,7 +104,7 @@ In addition, the default console log message is always "email already exist", ma
      <td><a href="https://github.com/Manraj45/soen390-team08/issues/176">176</a></td>
     <td>Account payable showing the quantity in stock and not the quantity bought</td>
     <td>High</td>
-    <td>In progress</td>
+    <td>Done</td>
   </tr>
 <tr>
      <td><a href="https://github.com/Manraj45/soen390-team08/issues/148">148</a></td>
