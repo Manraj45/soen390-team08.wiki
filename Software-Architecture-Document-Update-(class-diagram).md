@@ -72,3 +72,33 @@ The `bike_routes` uses the `BikeOrderService`. The `BikeOrderService` follows th
 ![User Log](https://cdn.discordapp.com/attachments/510590723553492992/821899391509463040/unknown.png)
 
 The `user_log_routes` uses the `UserLogService`. The `UserLogService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `UserLogDao` which fetches the information from the database using the `Bike` model. `BikeOrderService`, `AccountManagementService`. `RegistrationService` and `AccountingService` use the `UserLogService`.
+
+---
+
+## Email Service
+
+### Class Diagram
+
+![Email Service](https://media.discordapp.net/attachments/484102130286854144/829425173660303420/unknown.png?width=494&height=701)
+
+The `email_routes` uses the `EmailService`. The `EmailService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `EmailDao` which fetches the information from the database.
+
+---
+
+## Reporting Service
+
+### Class Diagram
+
+![Reporting Service](https://media.discordapp.net/attachments/484102130286854144/829425846795239475/unknown.png?width=701&height=701)
+
+The `accouting_routes` uses the `ReportingService`. The `ReportingService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `ReportDao` which fetches the information from the database.
+
+---
+
+## Triggers
+
+### Class Diagram
+
+![Trigger Service](https://media.discordapp.net/attachments/484102130286854144/829423936197754940/unknown.png?width=522&height=702)
+
+The `triggers_routes` uses the `TriggerService`. This last class deals with the `TriggerDao` which fetches the information from the database.
