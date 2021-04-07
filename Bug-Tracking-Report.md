@@ -134,7 +134,6 @@ In addition, the default console log message is always "email already exist", ma
      <td><a href="https://github.com/Manraj45/soen390-team08/issues/183">183</a></td>
     <td>When authentication token fails the user is not redirected to login page</td>
     <td>High</td>
-    <td>Done</td>
+    <td>In progress</td>
   </tr>
-Order component accept quantity of 0 in frontend
 </table>
