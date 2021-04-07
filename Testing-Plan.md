@@ -173,3 +173,21 @@ Tests the bike order service to check the following cases, on several combinatio
 * Verify valid data type for price
 * Verify positive quantity
 * Verify positive price
+
+## [Reporting Service (Sprint 3)](https://github.com/Manraj45/soen390-team08/blob/development/bike-erp/backend/src/test/services/reportingService/reportingService.test.ts)
+
+Tests the reporting service to check the following cases, on several combinations of the following:
+
+Sales Report:
+
+* Verify if the start date is entered
+* Verify if the end date is entered
+* Verify if the start date is greater than end date
+* Verify if we can fetch the information
+
+Expenses Report:
+
+* Verify if the start date is entered
+* Verify if the end date is entered
+* Verify if the start date is greater than end date
+* Verify if we can fetch the information
