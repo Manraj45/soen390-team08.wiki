@@ -192,3 +192,5 @@ Test Coverage:
 To generate the test coverage, you can run the following command under backend: `npm run testCoverage`
 
 ![Code Coverage](https://cdn.discordapp.com/attachments/484102130286854144/829433375995461734/unknown.png)
+
+![Detail Coverage](https://cdn.discordapp.com/attachments/484102130286854144/829434640770793553/unknown.png)
