@@ -59,4 +59,7 @@ Payment page allows the user to process a transaction of their recent order. Thi
 
 ***
 
+## Updated UI for Order Bike
+![Order Bike UI Updated](https://cdn.discordapp.com/attachments/484102130286854144/829410410880958514/Order_Bike_Updated_UI.png)
+***
 ## Mobile mockups can be found [here](https://github.com/nasaku898/soen390-team08/wiki/UI-Mockups-(mobile)).
