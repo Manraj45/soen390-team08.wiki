@@ -86,8 +86,8 @@ The following user stories passed their user acceptance tests and have been clos
     <td><a href="https://github.com/Manraj45/soen390-team08/issues/8">8</a></td>
     <td>
         <ul>User can select to generate report</ul>
-        <ul>CSV is generated and download for the user</ul>
-      <ul>PDF is generated and download for the user</ul></td>
+        <ul>CSV is generated and downloaded for the user</ul>
+      <ul>PDF is generated and downloaded for the user</ul></td>
     <td><ul>Manraj Rai</ul><ul>Lauren Lim</ul></td>
     <td>April 7th, 2020 (Sprint 4)</td>
   </tr>
