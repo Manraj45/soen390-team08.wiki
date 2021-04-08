@@ -24,7 +24,7 @@ The following user stories passed their user acceptance tests and have been clos
     <th>Date</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/2">2</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/2">2</a></td>
     <td><ul>User can view the inventory</ul>
         <ul>User can track the quantity available of the inventory</ul>
         <ul>User can view the location of the inventory</ul></td>
@@ -32,7 +32,7 @@ The following user stories passed their user acceptance tests and have been clos
     <td> February 24th, 2020 (Sprint 2)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/9">9</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/9">9</a></td>
     <td>
         <ul>The system monitors user activity</ul>
         <ul>The system logs out the current user after a certain amount of time</ul>
@@ -41,14 +41,14 @@ The following user stories passed their user acceptance tests and have been clos
     <td>February 19th, 2020 (Sprint 2)</td>
   </tr>
    <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/4">4</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/4">4</a></td>
     <td>
         <ul>User can track all financials</ul>
     <td><ul>Simon Lim</ul><ul>Manraj Rai</ul><ul> Samuel Huang</ul></td>
     <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
  <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/7">7</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/7">7</a></td>
     <td>
         <ul>User can access logs</ul>
         <ul>User can audit trails</ul>
@@ -57,7 +57,7 @@ The following user stories passed their user acceptance tests and have been clos
     <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
    <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/6">6</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/6">6</a></td>
     <td>
         <ul>Admin accesses the "role assignment" page</ul>
         <ul>User can audit trails</ul>
@@ -66,13 +66,39 @@ The following user stories passed their user acceptance tests and have been clos
     <td>March 17th, 2020 (Sprint 3)</td>
   </tr>
    <tr>
-    <td><a href="https://github.com/nasaku898/soen390-team08/issues/1">1</a></td>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/1">1</a></td>
     <td>
         <ul>User can view the material list</ul>
         <ul>User can create new list of material</ul>
         <ul>System displays the material needed for a part</ul>
     <td><ul>Simon Lim</ul><ul>Samuel Huang</ul></td>
     <td>March 17th, 2020 (Sprint 3)</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/5">5</a></td>
+    <td>
+        <ul>User can toggle triggers on and off</ul>
+        <ul>Behaviour of application changes based on triggers</ul></td>
+    <td><ul>Manraj Rai</ul><ul>Simon Lim</ul><ul>Bowen Song</ul></td>
+    <td>April 7th, 2020 (Sprint 4)</td>
+  </tr>
+ <tr>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/8">8</a></td>
+    <td>
+        <ul>User can select to generate report</ul>
+        <ul>CSV is generated and download for the user</ul>
+      <ul>PDF is generated and download for the user</ul></td>
+    <td><ul>Manraj Rai</ul><ul>Lauren Lim</ul></td>
+    <td>April 7th, 2020 (Sprint 4)</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Manraj45/soen390-team08/issues/8">8</a></td>
+    <td>
+        <ul>User can receive an email when they order a bike</ul>
+        <ul>User can receive an email when they order a component</ul>
+      <ul>A user whose role is changed can receive an email</ul></td>
+    <td><ul>Manraj Rai</ul><ul>Simon Lim</ul><ul>Bowen Song</ul></td>
+    <td>April 7th, 2020 (Sprint 4)</td>
   </tr>
 </table>
 
