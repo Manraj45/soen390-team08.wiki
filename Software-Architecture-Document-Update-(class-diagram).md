@@ -48,7 +48,7 @@ The `account_management_route` uses the `AccountManagementService`. This last cl
 
 ### Class Diagram
 
-[[images/ClassDiagram-Accounting.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838819325728915466/390_-_Class_diagram_sprint_3-Page-2.png)
 
 The `accounting_routes` uses the `AccountingService`. This last class follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `AccountPayableDao` which fetches the information from the database using the `AccountPayable` model.
 In addition, the `AccountingService` deals with the `AccountReceivableDao` which fetches the information from the database using the `AccountReceivable` model.
