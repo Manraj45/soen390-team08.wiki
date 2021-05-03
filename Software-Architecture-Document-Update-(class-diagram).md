@@ -4,7 +4,7 @@
 
 ### Class Diagram
 
-[[images/ClassDiagrams-AuthentificationService.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838810052738547732/unknown.png)
 
 The `authentication_route` uses the `AuthentificationService`. This last class follows the `singleton` pattern. In fact, we utilize the singleton pattern to avoid having many instances of this service being created. Therefore whenever a class needs to use it, it will always be the same instance. The way we implemented is by making the constructor private thus not allowing the creation outside of this class. Next, we implemented a getter that will instantiate the singleton or return the instance that has already been created.
 
@@ -16,7 +16,7 @@ The `AccountDao` is a class that interact with the `Account` model to fetch the 
 
 ### Class Diagram
 
-[[images/ClassDiagrams-RegistrationService.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838810214165512262/unknown.png)
 
 The `registration_route` uses the `RegistrationService`. This last class follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`.
 
@@ -28,7 +28,7 @@ Like the `AuthentificationService`, the `RegistrationService` deals with the `Ac
 
 ### Class Diagram
 
-[[images/ClassDiagrams-InventoryManagementService.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838810340988289034/unknown.png)
 
 The `component_route` uses the `InventoryManagementService`. This last class deals with the `ComponentDao` which fetches the information from the database using the `Component` model.
 
@@ -38,7 +38,7 @@ The `component_route` uses the `InventoryManagementService`. This last class dea
 
 ### Class Diagram
 
-[[images/ClassDiagram-AccountManagement.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838810587127480330/unknown.png)
 
 The `account_management_route` uses the `AccountManagementService`. This last class follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. The `AccountManagementService` deals with the `AccountDao` which fetches the information from the database using the `Account` model.
 
@@ -59,7 +59,7 @@ In addition, the `AccountingService` deals with the `AccountReceivableDao` which
 
 ### Class Diagram
 
-[[images/ClassDiagram-BikeOrder.png]]
+![](https://cdn.discordapp.com/attachments/484102130286854144/838810707226918922/unknown.png)
 
 The `bike_routes` uses the `BikeOrderService`. The `BikeOrderService` follows the `singleton` pattern. The implementation of this pattern is the same as the `AuthentificationService`. This last class deals with the `BikeDao` which fetches the information from the database using the `Bike` model.
 
